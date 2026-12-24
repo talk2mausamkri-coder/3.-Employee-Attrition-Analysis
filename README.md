@@ -36,35 +36,7 @@ Employee turnover directly impacts organizational productivity, hiring costs, an
 ---
 
 ## 🖼️ Dashboard & Visual Analysis
-
 ### 1. Overall Employee Attrition Distribution
-![Overall Attrition](Screenshot_20261224_115302.jpg)
-
-### 2. Impact of Overtime on Employee Attrition
-![Overtime Impact](Screenshot_20261224_115937.jpg)
-
-### 3. Employee Attrition Across Job Roles
-![Job Roles Attrition](Screenshot_20261224_120010.jpg)
-
-### 4. Employee Attrition by Department
-![Department Attrition](Screenshot_20261224_120038.jpg)
-
-### 5. Employee Attrition by Marital Status
-![Marital Status Attrition](Screenshot_20261224_120108.jpg)
-
-### 6. Work-Life Balance vs Employee Attrition
-![Work Life Balance](Screenshot_20261224_120154.jpg)
-
-### 7. Employee Attrition by Voice Sentiment Tone
-![Voice Sentiment Tone](Screenshot_20261224_120226.jpg)
-
----
-
-## 💡 HR Recommendations & Conclusion
-- **Overtime Management:** Redistribute workloads in high-overtime teams and introduce compensatory time-off policies to reduce burnout-driven attrition.
-- **Targeted Retention for Sales & Lab Roles:** Review compensation structures, incentives, and career progression paths for Sales Representatives and Laboratory Technicians.
-- **Sentiment-Based Early Intervention:** Conduct regular pulse surveys and one-on-one check-ins with employees showing negative sentiment tones to address grievances proactively.
-- ### 1. Overall Employee Attrition Distribution
 ![Overall Attrition](Screenshot_20261224_115302.jpg)
 
 ### 2. Impact of Overtime on Employee Attrition
@@ -86,8 +58,15 @@ Employee turnover directly impacts organizational productivity, hiring costs, an
 ![Voice Sentiment Tone](Nayi_Uploaded_File_Ka_Naam.jpg)
 
 
+
+
+
 ---
 
+## 💡 HR Recommendations & Conclusion
+- **Overtime Management:** Redistribute workloads in high-overtime teams and introduce compensatory time-off policies to reduce burnout-driven attrition.
+- **Targeted Retention for Sales & Lab Roles:** Review compensation structures, incentives, and career progression paths for Sales Representatives and Laboratory Technicians.
+- **Sentiment-Based Early Intervention:** Conduct regular pulse surveys and one-on-one check-ins with employees showing negative sentiment tones to address grievances proactively.
 ## 👩‍💼 About the Author
 **Mausam Kumari**  
 MBA – Human Resource Management | Aspiring HR & Talent Acquisition Professional  
