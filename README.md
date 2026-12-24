@@ -70,5 +70,6 @@ Employee turnover directly impacts organizational productivity, hiring costs, an
 ## 👩‍💼 About the Author
 **Mausam Kumari**  
 MBA – Human Resource Management | Aspiring HR & Talent Acquisition Professional  
-- 🔗 [LinkedIn Profile](https://linkedin.com)  
-- 💻 [GitHub Portfolio](https://github
+-- 🔗 [LinkedIn Profile](https://linkedin.com)
+- 💻 [GitHub Portfolio](https://github.com)
+- 
